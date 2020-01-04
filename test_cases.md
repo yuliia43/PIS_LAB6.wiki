@@ -1,5 +1,5 @@
 
 # Тестові сценарії
-![](https://i.ibb.co/xmKg8gs/t1.png)
-![](https://i.ibb.co/st0wxVJ/t2.png)
-![](https://i.ibb.co/DWpcBzW/t3.png)
+![](https://i.ibb.co/Syv2TMG/t1.png)
+![](https://i.ibb.co/c6dB6fV/t2.png)
+![](https://i.ibb.co/c6dB6fV/t2.png)
